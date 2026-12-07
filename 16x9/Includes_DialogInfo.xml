@@ -1471,24 +1471,18 @@
 	<include name="InfoMainRating">
 		<control type="group">
 			<visible>!String.IsEmpty(ListItem.Rating(imdb)) | !String.IsEmpty(ListItem.Rating)</visible>
-			<width>165</width>
-			<control type="grouplist">
+			<width>120</width>
+			<control type="group">
 				<visible>!String.IsEmpty(ListItem.Rating(imdb))</visible>
-				<top>10</top>
-				<width>165</width>
-				<height>60</height>
-				<orientation>horizontal</orientation>
-				<align>center</align>
-				<itemgap>8</itemgap>
+				<width>120</width>
 				<control type="image">
 					<width>65</width>
-					<height>60</height>
-					<aspectratio aligny="center">keep</aspectratio>
+					<aspectratio>keep</aspectratio>
 					<texture>logos/imdb.png</texture>
 				</control>
 				<control type="label">
+					<left>65</left>
 					<width>auto</width>
-					<height>60</height>
 					<label>$INFO[ListItem.Rating(imdb)]</label>
 					<font>font16_title_bold</font>
 					<textcolor>grey</textcolor>
@@ -1496,8 +1490,7 @@
 			</control>
 			<control type="label">
 				<visible>String.IsEmpty(ListItem.Rating(imdb))</visible>
-				<width>165</width>
-				<height>60</height>
+				<width>120</width>
 				<align>center</align>
 				<label>$INFO[ListItem.Rating]</label>
 				<font>font16_title_bold</font>
