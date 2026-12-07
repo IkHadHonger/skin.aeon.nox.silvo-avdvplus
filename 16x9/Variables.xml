@@ -281,10 +281,6 @@
 		<value condition="String.IsEmpty(ListItem.Votes)">$LOCALIZE[563]</value>
 		<value>$INFO[ListItem.Votes,, $LOCALIZE[205]]</value>
 	</variable>
-	<variable name="InfoMainVotesVar">
-		<value condition="!String.IsEmpty(ListItem.Rating(imdb))">$INFO[ListItem.Votes(imdb),, $LOCALIZE[205]]</value>
-		<value>$VAR[RatingAndVotesVar]</value>
-	</variable>
 	<variable name="CustomRatingAndVotesVar">
 		<value condition="String.IsEmpty(Container(4800).ListItem.Votes)">$LOCALIZE[563]</value>
 		<value>$INFO[Container(4800).ListItem.Votes,, $LOCALIZE[205]]</value>

@@ -1503,15 +1503,6 @@
 				<font>font16_title_bold</font>
 				<textcolor>grey</textcolor>
 			</control>
-			<control type="label">
-				<top>61</top>
-				<width>165</width>
-				<height>21</height>
-				<align>center</align>
-				<label>[LOWERCASE]$VAR[InfoMainVotesVar][/LOWERCASE]</label>
-				<font>font10</font>
-				<textcolor>grey</textcolor>
-			</control>
 		</control>
 	</include>
 	<!-- <include name="InfoMainRating">
