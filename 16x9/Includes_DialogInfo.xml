@@ -1474,6 +1474,7 @@
 			<width>165</width>
 			<control type="grouplist">
 				<visible>!String.IsEmpty(ListItem.Rating(imdb))</visible>
+				<top>10</top>
 				<width>165</width>
 				<height>60</height>
 				<orientation>horizontal</orientation>
@@ -1503,9 +1504,9 @@
 				<textcolor>grey</textcolor>
 			</control>
 			<control type="label">
-				<top>50</top>
+				<top>61</top>
 				<width>165</width>
-				<height>30</height>
+				<height>21</height>
 				<align>center</align>
 				<label>[LOWERCASE]$VAR[InfoMainVotesVar][/LOWERCASE]</label>
 				<font>font12</font>

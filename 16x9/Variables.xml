@@ -282,7 +282,7 @@
 		<value>$INFO[ListItem.Votes,, $LOCALIZE[205]]</value>
 	</variable>
 	<variable name="InfoMainVotesVar">
-		<value condition="!String.IsEmpty(ListItem.Rating(imdb))">$INFO[ListItem.Votes(imdb),, $LOCALIZE[205]]</value>
+		<value condition="!String.IsEmpty(ListItem.Rating(imdb))">$INFO[ListItem.Votes(imdb)]</value>
 		<value>$VAR[RatingAndVotesVar]</value>
 	</variable>
 	<variable name="CustomRatingAndVotesVar">
