@@ -1509,7 +1509,7 @@
 				<height>21</height>
 				<align>center</align>
 				<label>[LOWERCASE]$VAR[InfoMainVotesVar][/LOWERCASE]</label>
-				<font>font12</font>
+				<font>font10</font>
 				<textcolor>grey</textcolor>
 			</control>
 		</control>
