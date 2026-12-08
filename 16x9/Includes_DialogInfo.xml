@@ -560,6 +560,8 @@
 		<onclick>SetProperty(item_poster,$INFO[Container($PARAM[id]).Listitem.Art(poster)],Home)</onclick>
 		<onclick>SetProperty(item_filename,$INFO[Container($PARAM[id]).Listitem.FileName],Home)</onclick>
 		<onclick>SetProperty(item_ext,$INFO[Container($PARAM[id]).Listitem.FileExtension],Home)</onclick>
+		<onclick>SetProperty(item_disc_path,$INFO[Container($PARAM[id]).ListItem.DecodedFileNameAndPath],Home)</onclick>
+		<onclick>SetProperty(item_version_name,$INFO[Container($PARAM[id]).ListItem.VideoVersionName],Home)</onclick>
 		<onclick condition="Container($PARAM[id]).ListItem.IsResumable + !String.IsEqual(Container($PARAM[id]).ListItem.PercentPlayed,0)">SetProperty(item_percentplayed,$INFO[Container($PARAM[id]).ListItem.PercentPlayed,,%],Home)</onclick>
 		<onclick condition="Container($PARAM[id]).ListItem.IsResumable + !String.IsEqual(Container($PARAM[id]).ListItem.Property(WatchedEpisodePercent),0)">SetProperty(item_percentplayed,$INFO[Container($PARAM[id]).ListItem.Property(WatchedEpisodePercent),,%],Home)</onclick>
 		<onclick condition="!String.IsEmpty(Container($PARAM[id]).ListItem.UniqueID(tmdb))">SetProperty(tmdb_id,$INFO[Container($PARAM[id]).ListItem.UniqueID(tmdb),plugin://plugin.video.themoviedb.helper/?info=details&amp;tmdb_id=],Home)</onclick>
